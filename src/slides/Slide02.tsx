@@ -37,7 +37,7 @@ const RECALL_BARS = [
     textCol: 'text-[#FB7185]',
   },
   {
-    label: 'LLM Zero-shot (E7 · gemini-2.5-flash)',
+    label: 'LLM Zero-shot (E7 · gemini-3.5-flash)',
     val: 23.6,
     valText: '23.6%',
     sub: 'Bỏ sót 76.4%, chậm & tốn hạn mức Cloud',
