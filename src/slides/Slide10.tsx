@@ -31,7 +31,7 @@ export const Slide10: React.FC = () => {
         section="04 · Đối chứng"
         slideCode="10"
         title="Đối chứng LLM Zero-shot (E7): Khác gì dán vào ChatGPT?"
-        subtitle="Thực nghiệm gemini-2.5-flash trên n = 150 mẫu phân tầng từ tập test — chứng minh vai trò tách bạch của Local AI và LLM."
+        subtitle="Thực nghiệm gemini-3.5-flash trên n = 150 mẫu phân tầng từ tập test — chứng minh vai trò tách bạch của Local AI và LLM."
         accent="rose"
       />
 
