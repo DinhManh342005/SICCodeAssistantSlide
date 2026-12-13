@@ -15,7 +15,7 @@ const QA_ITEMS: QAItem[] = [
     id: 1,
     tag: 'E7 vs Local',
     q: 'Khác gì dán code vào ChatGPT / Gemini?',
-    a: 'E7 (gemini-2.5-flash, n=150) bỏ sót 76.4% (Recall 0.236, F1 0.342), chậm 2.4× CPU (610 ms/hàm), rate-limit & lộ code. Hệ thống quét 100% local, LLM chỉ gọi on-demand cho 1 hàm sau lọc bí mật + sandbox.',
+    a: 'E7 (gemini-3.5-flash, n=150) bỏ sót 76.4% (Recall 0.236, F1 0.342), chậm 2.4× CPU (610 ms/hàm), rate-limit & lộ code. Hệ thống quét 100% local, LLM chỉ gọi on-demand cho 1 hàm sau lọc bí mật + sandbox.',
   },
   {
     id: 2,

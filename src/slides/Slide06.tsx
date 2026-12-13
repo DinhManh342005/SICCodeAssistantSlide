@@ -80,7 +80,7 @@ const EXPERIMENTS = [
   {
     code: 'E7',
     name: 'LLM Zero-shot',
-    desc: 'gemini-2.5-flash (150 mẫu)',
+    desc: 'gemini-3.5-flash (150 mẫu)',
     style: 'border-[#FB7185]/45 bg-[#FB7185]/10 text-[#FB7185]',
     badge: 'bg-[#FB7185]/20 text-[#FB7185]',
   },

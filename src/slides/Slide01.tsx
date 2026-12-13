@@ -5,28 +5,28 @@ import { Code2, Cpu, ShieldCheck, Sparkles, Terminal } from 'lucide-react';
 const TEAM = [
   {
     name: 'Nguyễn Văn Bằng',
-    role: 'Người 1',
+    role: 'Thành viên 1',
     accent: 'text-[#38BDF8] border-[#38BDF8]/35 bg-[#38BDF8]/12',
     desc: 'Dữ liệu & mô hình Python, Plugin VS Code (Diagnostics, Tree View, Quick Fix, .vsix)',
     icon: Code2,
   },
   {
     name: 'Đinh Đức Mạnh',
-    role: 'Người 2',
+    role: 'Thành viên 2',
     accent: 'text-[#818CF8] border-[#818CF8]/35 bg-[#818CF8]/12',
     desc: 'Dữ liệu & mô hình Java, tree-sitter, /scan, Ensemble, quét WebGoat & Model Card',
     icon: ShieldCheck,
   },
   {
     name: 'Thái Quốc Bảo',
-    role: 'Người 3',
+    role: 'Thành viên 3',
     accent: 'text-[#34D399] border-[#34D399]/35 bg-[#34D399]/12',
     desc: 'Dữ liệu & baseline JS/TS, API LLM (/explain, /tests, /performance), lọc bí mật & Docker Sandbox',
     icon: Terminal,
   },
   {
     name: 'Vũ Đình Hiếu',
-    role: 'Người 4',
+    role: 'Thành viên 4',
     accent: 'text-[#A855F7] border-[#A855F7]/35 bg-[#A855F7]/12',
     desc: 'Pipeline ML (ml/), Mô hình đa ngôn ngữ E4 / CodeBERT E5, Hybrid E6, Benchmark CPU, XAI, E7 & Docker',
     icon: Cpu,
