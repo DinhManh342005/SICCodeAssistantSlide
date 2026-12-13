@@ -112,7 +112,7 @@ export const Slide03: React.FC = () => {
             <div className="flex items-center gap-3">
               <CheckCircle2 className="w-6 h-6 text-[#34D399]" />
               <h3 className="font-display text-[28px] font-bold text-[#F8FAFC]">
-                Bảng mức hỗ trợ bản chốt (4 ngôn ngữ)
+                Bảng mức hỗ trợ bản chốt (3 ngôn ngữ)
               </h3>
             </div>
             <span className="font-mono text-[16px] text-[#34D399] px-3.5 py-1 rounded-full bg-[#34D399]/12 border border-[#34D399]/35">
